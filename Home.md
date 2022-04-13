@@ -3,7 +3,7 @@ Welcome to the Coding Assessment wiki!
 Coding Assessment is a C# solution that takes in an input of a paragraph and checks for the number of palindrome words, Give the number of palindrome sentences, list the unique words of a paragraph with the count of the word instance Let the user also input a letter and list all words containing that letter.
 
 
-Demonstrates
+**Demonstrates**
  
     1. Counting of Palindrome Words of a paragraph
     2. Counting Palindrome Sentences of a paragraph
