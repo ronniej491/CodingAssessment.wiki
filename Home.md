@@ -21,8 +21,10 @@ clone project from: https://github.com/ronniej491/CodingAssessment.git
 ***
 
 **Run the application**
-The Angular CLI includes a server, for you to build and serve your app locally.
+The dot-net cli includes commands, for you to build and run your application.
 
     Navigate to the workspace folder, such as my-app.
 
-    Run the following command:
+    Run the following command: 
+    cd my-app
+    ng serve --open
