@@ -21,6 +21,7 @@ clone project from: https://github.com/ronniej491/CodingAssessment.git
 ***
 
 **Run the application**
+
 The dotnet cli includes commands, for you to build and run your application.
 
     Navigate to the workspace folder, such as my-app.
