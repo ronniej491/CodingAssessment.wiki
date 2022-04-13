@@ -20,6 +20,9 @@ clone project from: https://github.com/ronniej491/CodingAssessment.git
 
 ***
 
-**Build**
+**Run the application**
+The Angular CLI includes a server, for you to build and serve your app locally.
 
-Run ng build to build the project. The build artifacts will be stored in the dist/ directory. Use the -prod flag for a production build.
+    Navigate to the workspace folder, such as my-app.
+
+    Run the following command:
