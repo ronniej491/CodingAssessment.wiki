@@ -10,11 +10,16 @@ Demonstrates
     3. List and Count Unique Words of a paragraph
     4. Query a paragraph by input of a letter and displays all words the letter is contain
 
-Installation
+
 ***
+
+**Installation**
+
 clone project from: https://github.com/ronniej491/CodingAssessment.git
 
 
-Build
 ***
+
+**Build**
+
 Run ng build to build the project. The build artifacts will be stored in the dist/ directory. Use the -prod flag for a production build.
