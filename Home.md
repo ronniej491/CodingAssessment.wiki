@@ -11,6 +11,7 @@ Demonstrates
     4. Query a paragraph by input of a letter and displays all words the letter is contain
 
 Installation
+
 clone project from: https://github.com/ronniej491/CodingAssessment.git
 
 Build
