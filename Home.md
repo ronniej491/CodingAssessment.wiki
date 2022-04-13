@@ -12,9 +12,11 @@ Demonstrates
 
 Installation
 
+***
+
+
 clone project from: https://github.com/ronniej491/CodingAssessment.git
 
-***
 
 Build
 
